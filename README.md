@@ -13,6 +13,9 @@
 
 
 ## Changelog
+### 0.0.7 (2026-12-29)
+* added support for weak 1024-bit DH key exchange
+
 ### 0.0.6 (2022-01-02)
 * (rrov1) added scanned pages counter
 
@@ -41,7 +44,7 @@
 
 The MIT License (MIT)
 
-Copyright (c) 2022 rrov1
+Copyright (c) 2026 rrov1
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

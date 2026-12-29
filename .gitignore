@@ -1,2 +1,3 @@
 .dev-server
 .vscode
+node_modules

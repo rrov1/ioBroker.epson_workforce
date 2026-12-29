@@ -14,8 +14,12 @@
             "en": "docs/en/doc_epson_workforce_en.md",
             "de": "docs/de/doc_epson_workforce_de.md"
         },
-        "version": "0.0.6",
+        "version": "0.0.7",
         "news": {
+            "0.0.7": {
+                "en": "added support for weak 1024-bit DH key exchange",
+                "de": "Unterstützung für schwachen 1024-Bit-DH-Schlüsselaustausch hinzugefügt"
+            },
             "0.0.6": {
                 "en": "added scanned pages counter",
                 "de": "Zähler für gescannte Seiten ergänzt"

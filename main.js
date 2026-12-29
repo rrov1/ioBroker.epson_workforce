@@ -4,6 +4,13 @@
 "use strict";
 var utils = require('@iobroker/adapter-core'); // Get common adapter utils
 var request = require('request');
+var requestOptions = {
+    rejectUnauthorized: false,
+    agentOptions: {
+        minVersion: 'TLSv1.2',
+        ciphers: 'DEFAULT:@SECLEVEL=1'
+    }
+};
 var lang = 'de';
 var callReadPrinter;
 var ip = '';
@@ -87,7 +94,7 @@ function readPrinterStatus() {
     var link = 'http://' + ip + '/PRESENTATION/ADVANCED/INFO_PRTINFO/TOP';
     var unreach = true;
 
-    request({"rejectUnauthorized": false, "url": link, "method": "GET"}, async function(error, response, body) {
+    request({"rejectUnauthorized": false, requestOptions, "url": link, "method": "GET"}, async function(error, response, body) {
         if (!error && response.statusCode === 200) {
             unreach = false;
             var match, rx;
@@ -181,7 +188,7 @@ function readPrinterNetwork() {
     var unreach = true;
     adapter.setState('ip', {val: ip, ack: true});
 
-    request({"rejectUnauthorized": false, "url": link, "method": "GET"}, function(error, response, body) {
+    request({"rejectUnauthorized": false, requestOptions, "url": link, "method": "GET"}, function(error, response, body) {
         if (!error && response.statusCode === 200) {
             unreach = false;
             var match, rx;
