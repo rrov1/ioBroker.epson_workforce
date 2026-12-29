@@ -13,6 +13,9 @@
 
 
 ## Changelog
+### 0.0.8 (2026-12-29)
+* dependencies updated
+
 ### 0.0.7 (2026-12-29)
 * added support for weak 1024-bit DH key exchange
 

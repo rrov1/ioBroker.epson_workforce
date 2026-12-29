@@ -14,8 +14,12 @@
             "en": "docs/en/doc_epson_workforce_en.md",
             "de": "docs/de/doc_epson_workforce_de.md"
         },
-        "version": "0.0.7",
+        "version": "0.0.8",
         "news": {
+            "0.0.8": {
+                "en": "dependencies updated",
+                "de": "Abhängigkeiten aktualisiert"
+            },
             "0.0.7": {
                 "en": "added support for weak 1024-bit DH key exchange",
                 "de": "Unterstützung für schwachen 1024-Bit-DH-Schlüsselaustausch hinzugefügt"
@@ -35,7 +39,8 @@
             "0.0.3": {
                 "en": "install failure of package fixed",
                 "de": "Installationsfehler korrigiert"
-            },"0.0.2": {
+            },
+            "0.0.2": {
                 "en": "switched to regexp, added multi language printer page support and added more states",
                 "de": "Umstellung auf regexp, Erkennung der Werte auf der Druckerseite in allen Sprachen, mehr Statuswerte bereitgestellt"
             },
@@ -134,7 +139,8 @@
                 "desc": "Channel for waste collector state"
             },
             "native": {}
-        },{
+        },
+        {
             "_id": "ip",
             "type": "state",
             "common": {
